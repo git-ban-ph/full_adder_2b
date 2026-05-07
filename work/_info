@@ -1,0 +1,149 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vfull_adder
+!s110 1778128782
+!i10b 1
+!s100 S`HX3G9;Q>Z`UU=gZ[?=m0
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IQ;?G^`eo@ANT`:V0<BHWM0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/abeln/Documents/FPGA Projects/full_adder_2b
+w1778128746
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder.v
+!i122 50
+L0 1 23
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1778128782.000000
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
+vfull_adder_2b
+!s110 1778128697
+!i10b 1
+!s100 aOWZk8zG^;ce7mVg7liMM1
+R0
+I@BaeicdhPL0S=90RCmBcG3
+R1
+R2
+w1778127645
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder_2b.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder_2b.v
+!i122 49
+L0 1 22
+R3
+r1
+!s85 0
+31
+!s108 1778128697.000000
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder_2b.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/full_adder_2b.v|
+!i113 1
+R4
+R5
+vhalf_adder
+Z6 !s110 1778124494
+!i10b 1
+!s100 OGJkg?h:7zoOlaI12eHDe2
+R0
+Igeg_]SHf>gc4kez0[ATEz2
+R1
+R2
+w1778117457
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/half_adder.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/half_adder.v
+!i122 36
+L0 14 21
+R3
+r1
+!s85 0
+31
+Z7 !s108 1778124494.000000
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/half_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/half_adder.v|
+!i113 1
+R4
+R5
+vtb_full_adder
+R6
+!i10b 1
+!s100 hPZXX<z2nOZbP24Q[=Ng93
+R0
+ILX=ha=?bj23BzfA7H>bFG0
+R1
+R2
+w1778119521
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder.v
+!i122 39
+L0 4 32
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder.v|
+!i113 1
+R4
+R5
+vtb_full_adder_2b
+!s110 1778128440
+!i10b 1
+!s100 G<_2;fh5o4]f296OSAk4:1
+R0
+IcjWKKcTEP>M3>RWi@TE]P3
+R1
+R2
+w1778128409
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder_2b.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder_2b.v
+!i122 47
+L0 3 29
+R3
+r1
+!s85 0
+31
+!s108 1778128440.000000
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder_2b.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_full_adder_2b.v|
+!i113 1
+R4
+R5
+vtb_half_adder
+R6
+!i10b 1
+!s100 EP1[WOZBS;5<k^bW;iYVA3
+R0
+I`Sz;0_A3<^>m0Xgg4dl^93
+R1
+R2
+w1778118349
+8C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_half_adder.v
+FC:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_half_adder.v
+!i122 37
+L0 4 26
+R3
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_half_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/abeln/Documents/FPGA Projects/full_adder_2b/tb_half_adder.v|
+!i113 1
+R4
+R5

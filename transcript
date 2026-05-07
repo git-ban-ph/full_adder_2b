@@ -1,0 +1,69 @@
+# Compile of tb_full_adder_2b.v was successful.
+vsim work.tb_full_adder_2b
+# vsim work.tb_full_adder_2b 
+# Start time: 12:30:42 on May 07,2026
+# Loading work.tb_full_adder_2b
+# Loading work.full_adder_2b
+# Loading work.half_adder
+# Loading work.full_adder
+add wave -position end  sim:/tb_full_adder_2b/A
+add wave -position end  sim:/tb_full_adder_2b/B
+add wave -position end  sim:/tb_full_adder_2b/S
+run
+run
+quit -sim
+# End time: 12:33:44 on May 07,2026, Elapsed time: 0:03:02
+# Errors: 0, Warnings: 2
+# Compile of tb_full_adder_2b.v was successful.
+vsim work.tb_full_adder_2b
+# vsim work.tb_full_adder_2b 
+# Start time: 12:34:04 on May 07,2026
+# Loading work.tb_full_adder_2b
+# Loading work.full_adder_2b
+# Loading work.half_adder
+# Loading work.full_adder
+add wave -position end  sim:/tb_full_adder_2b/A
+add wave -position end  sim:/tb_full_adder_2b/B
+add wave -position end  sim:/tb_full_adder_2b/S
+run
+quit -sim
+# End time: 12:37:18 on May 07,2026, Elapsed time: 0:03:14
+# Errors: 0, Warnings: 2
+# Compile of full_adder.v was successful.
+vsim work.tb_full_adder_2b
+# vsim work.tb_full_adder_2b 
+# Start time: 12:37:33 on May 07,2026
+# Loading work.tb_full_adder_2b
+# Loading work.full_adder_2b
+# Loading work.half_adder
+# Loading work.full_adder
+quit -sim
+# End time: 12:37:40 on May 07,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 2
+# Compile of full_adder_2b.v was successful.
+vsim work.tb_full_adder_2b
+# vsim work.tb_full_adder_2b 
+# Start time: 12:38:22 on May 07,2026
+# Loading work.tb_full_adder_2b
+# Loading work.full_adder_2b
+# Loading work.half_adder
+# Loading work.full_adder
+add wave -position end  sim:/tb_full_adder_2b/A
+add wave -position end  sim:/tb_full_adder_2b/B
+add wave -position end  sim:/tb_full_adder_2b/S
+run
+quit -sim
+# End time: 12:39:12 on May 07,2026, Elapsed time: 0:00:50
+# Errors: 0, Warnings: 3
+# Compile of full_adder.v was successful.
+vsim work.tb_full_adder_2b
+# vsim work.tb_full_adder_2b 
+# Start time: 12:39:44 on May 07,2026
+# Loading work.tb_full_adder_2b
+# Loading work.full_adder_2b
+# Loading work.half_adder
+# Loading work.full_adder
+add wave -position end  sim:/tb_full_adder_2b/A
+add wave -position end  sim:/tb_full_adder_2b/B
+add wave -position end  sim:/tb_full_adder_2b/S
+run
